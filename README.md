@@ -10,7 +10,7 @@ Get **Remige-Setup** from the [latest release](https://github.com/RakiSouL/remig
 
 - The installer is not signed, so Windows may show "Windows protected your PC": click **More info**, then **Run anyway**.
 - On first start Remige downloads [yt-dlp](https://github.com/yt-dlp/yt-dlp) (about 40 MB, only once) from its official releases and checks its SHA-256 before using it.
-- Remige updates itself: new versions come only from this repository's releases, are checked against the SHA-256 GitHub reports, and install when you close the app. You can turn this off in Settings > Updates.
+- Remige updates itself: new versions come only from this repository's releases, are checked against the SHA-256 GitHub reports, and install when you close the app. You can turn this off in Settings > Updates and system.
 
 ## What it does
 
@@ -18,11 +18,13 @@ Get **Remige-Setup** from the [latest release](https://github.com/RakiSouL/remig
 - Synced lyrics: the line being sung lights up, click a line to jump there
 - 10-band equalizer with presets, volume boost with a limiter, speed and pitch
 - Library: liked songs, your playlists, saved albums, followed artists, history
+- **Playlist maker**: a mix from the artists you pick (one or several, with similar artists if you like), from moods and genres, or from a few words of your own
 - Import playlists from Spotify, Deezer, Apple Music, YouTube or YouTube Music links, or from a CSV/M3U file
 - **Jam**: listen together with friends, everyone hears the same song at the same moment
 - **Shared playlists** that everyone with the code can edit
 - **Linked devices**: the same library, playlists, history, profile and friends on every PC you link, with a key or its QR code
 - **Friends**: add friends with their friend code or QR, see who is online and what they are listening to, invite them to your Jam
+- **Discord**: your Discord profile shows "Listening to Remige" with the song and its cover while you play
 - Profile with your most played artists and songs
 - Tray icon, media keys, Windows media controls, English and Italian
 
@@ -37,12 +39,15 @@ To work, it connects to:
 - **GitHub**: updates for Remige and yt-dlp
 - **Public Nostr relays**: Jam, shared playlists, linked devices and friends only. Everything is end-to-end encrypted with a key that is part of the code, so only people with the code can read it. Keep your link key to yourself; your friend code is meant to be shared and shows your profile and what you are listening to.
 
-The webcam is used only to read QR codes, inside the Scan QR window. The microphone is never used.
 - **The page of a link you import**: Spotify, Deezer, Apple Music or YouTube, read only to list the songs
+
+If the Discord app is open on your PC, Remige tells it what you are playing so your profile can show it; it goes nowhere else. Settings > Friends and devices > Show on Discord turns it off.
+
+The webcam is used only to read QR codes, inside the Scan QR window. The microphone is never used.
 
 ## Problems and ideas
 
-[Open an issue](https://github.com/RakiSouL/remige/issues). In the app, Settings > Privacy and legal has the same link.
+[Open an issue](https://github.com/RakiSouL/remige/issues). In the app, Settings > About > Privacy and legal has the same link.
 
 ## Legal
 
@@ -52,4 +57,4 @@ Remige is free and comes as is, without any warranty. It is an independent app, 
 
 ### In italiano
 
-Remige è un lettore musicale per Windows: cerchi e ascolti la musica di YouTube Music, senza account. Scarica **Remige-Setup** dall'[ultima release](https://github.com/RakiSouL/remige/releases/latest). Se Windows mostra "PC protetto da Windows", clicca **Ulteriori informazioni** e poi **Esegui comunque**. Al primo avvio Remige scarica yt-dlp dal sito ufficiale, una volta sola. Si aggiorna da solo. Con i dispositivi collegati hai la stessa libreria su più PC (una chiave o il suo QR), e con il codice amico vedi cosa ascoltano i tuoi amici e li inviti nella tua Jam. L'interfaccia è in italiano e in inglese. Per problemi o idee [apri una segnalazione](https://github.com/RakiSouL/remige/issues).
+Remige è un lettore musicale per Windows: cerchi e ascolti la musica di YouTube Music, senza account. Scarica **Remige-Setup** dall'[ultima release](https://github.com/RakiSouL/remige/releases/latest). Se Windows mostra "PC protetto da Windows", clicca **Ulteriori informazioni** e poi **Esegui comunque**. Al primo avvio Remige scarica yt-dlp dal sito ufficiale, una volta sola. Si aggiorna da solo. Con i dispositivi collegati hai la stessa libreria su più PC (una chiave o il suo QR), e con il codice amico vedi cosa ascoltano i tuoi amici e li inviti nella tua Jam. Puoi creare playlist dagli artisti che scegli, da un genere o da parole tue, e mostrare su Discord cosa stai ascoltando. L'interfaccia è in italiano e in inglese. Per problemi o idee [apri una segnalazione](https://github.com/RakiSouL/remige/issues).
